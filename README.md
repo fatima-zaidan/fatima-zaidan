@@ -1,82 +1,96 @@
-Fatima Zaidan – AI Engineer
+# Fatima Zaidan | AI Engineer
 
-👋 Hi, I’m Fatima! I design and implement end-to-end AI solutions, specializing in RAG pipelines,
+👋 Hi, I'm Fatima — an AI Engineer focused on turning business needs into practical, production-ready AI systems.
 
-multimodal systems, and production-ready AI deployments. I focus on building scalable, intelligent 
+I work at the intersection of **AI engineering, business requirements, and solution design**. I enjoy understanding complex problems, identifying where AI can add value, and translating those requirements into reliable, maintainable systems.
 
-systems that combine text, images, and structured data for real-world applications.
+My experience spans Generative AI, Retrieval-Augmented Generation (RAG), agentic systems, and conversational AI, with a particular interest in building complete AI solutions rather than isolated AI features.
 
-💼 About Me
+I'm especially interested in how thoughtful system design, structured workflows, and the right combination of AI capabilities can solve real-world business problems.
 
-   . AI Engineer with expertise in deploying AI solutions
+## 💡 About Me
 
-   . Experienced in multimodal AI, RAG, LLM fine-tuning, and multi-agent architectures
+- AI Engineer with hands-on experience designing and implementing end-to-end AI solutions.
+- Experienced in Generative AI, RAG pipelines, LLM applications, and multi-agent architectures.
+- Practical experience developing conversational and voice-based AI applications.
+- Interested in translating business requirements into effective AI solution designs.
+- Focused on reliability, explainability, system behavior, and production considerations.
+- Continuously expanding my knowledge of software architecture and AI system design.
 
-   . Passionate about deploying production-ready AI systems using modern MLOps and cloud infrastructure
- 
-   . Strong problem-solving and system design skills
+## 🧠 Areas of Focus
 
+### 1. Generative AI & LLM Engineering
+- Retrieval-Augmented Generation (RAG)
+- LLM integration and application development
+- Prompt engineering and structured outputs
+- LLM evaluation and response quality
+- Fine-tuning open-source models for specific tasks
+- Multimodal AI applications
 
-🛠️ Technical Expertise
+### 2. AI Solution Design & Agentic Systems
+- Translating business requirements into AI-powered workflows
+- Multi-agent architectures and orchestration
+- LangGraph, LangChain, and CrewAI
+- Tool calling and workflow orchestration
+- Combining deterministic business logic with LLM capabilities
+- Designing structured and maintainable AI workflows
 
-1. AI & Machine Learning:
-   
-   . End-to-end RAG pipelines (text + multimodal)
+### 3. Conversational & Voice AI
+- Real-time voice-based AI applications
+- Speech-to-text and text-to-speech integration
+- Multilingual and Arabic-language AI applications
+- Adaptive conversational workflows
+- Voice interaction and response evaluation
 
-   . Fine-tuning open-source LLMs for specific tasks
+### 4. Backend Engineering & Deployment
+- Python and FastAPI
+- REST API design and integration
+- PostgreSQL and vector databases
+- Docker and containerized applications
+- CI/CD fundamentals
+- Cloud deployment and infrastructure fundamentals
 
-   . Multi-agent AI design for complex workflows
+## ⭐ Featured Professional Experience
 
-   . LangChain & LangGraph integration for orchestrated AI reasoning
+### AI-Powered Recruitment Platform — AI Talent
 
-   . CrewAI usage for agent orchestration
+Contributed to the design and implementation of an end-to-end AI-powered recruitment platform covering the hiring journey, from candidate screening to intelligent interviews and assessment.
 
-2. Multimodal Systems:
-   
-   . Text + image + table processing from PDFs and documents
+Key areas of work:
 
-   . OCR with Tesseract
+- **AI-Powered CV Screening:** Developed workflows for candidate evaluation, job-requirement matching, and evidence-based ranking.
+- **Conversational Voice AI:** Worked on real-time Arabic and English voice interviews with adaptive conversation flows.
+- **Agentic Workflows:** Integrated AI capabilities into structured recruitment processes and automated workflows.
+- **Candidate Assessment:** Designed competency-based evaluation mechanisms with structured evidence and explainable assessment outputs.
+- **System Design & Reliability:** Applied a separation between deterministic business logic and LLM-driven capabilities to improve control, consistency, and reliability.
 
-   . Visual understanding with GPT-4o Vision
+This experience strengthened my understanding of building integrated AI products, connecting business requirements with AI capabilities, backend engineering, workflow design, and production considerations.
 
-   . Embeddings + vector database retrieval (FAISS, Chroma)
+## 🚀 Selected Projects
 
-   . Multilingual support: English, Arabic, French, and more
+My project work explores different applications of AI engineering:
 
+- **RAG Assistant:** Knowledge-based AI assistant using retrieval pipelines to provide relevant, grounded responses.
+- **Multi-Agent Travel Planner:** Agent-based application coordinating specialized tasks to generate travel recommendations and plans.
+- **Emotion Classification:** Fine-tuned machine learning model for emotion classification.
 
-3. Backend & Deployment:
- 
-   . FastAPI for AI service APIs
+## 🛠️ Technology Stack
 
-   . PostgreSQL for structured data storage
+| AI & Generative AI | Backend & Data | Frameworks & Tools | Infrastructure |
+|---|---|---|---|
+| LLMs, RAG, Fine-tuning | Python, FastAPI | LangChain, LangGraph | Docker |
+| Agentic AI | PostgreSQL | CrewAI | GitHub Actions |
+| Conversational AI | REST APIs | FAISS, Chroma | AWS |
+| Multimodal AI | Vector Databases | OpenAI APIs | CI/CD |
 
-   . Docker containerization for reproducible deployments
+## 📚 Continuous Learning
 
-   . CI/CD pipelines with GitHub Actions
+I'm actively developing my understanding of software architecture, distributed systems, AI system design, and the architectural trade-offs involved in building reliable applications.
 
-4. Deployed on AWS: EC2, S3, RDS
-   
-   . MLOps & DevOps
+My goal is to grow beyond implementing individual AI features and become increasingly effective at designing complete solutions that connect business objectives with sound engineering decisions.
 
-   . Production-ready AI workflows
+---
 
-   . Model versioning and monitoring
+📫 **Let's connect!**
 
-   . Automated deployment and scaling
-
-   . Integrating RAG pipelines with real-time querying
-
-
-💻 Tech Stack
-
-| AI / ML                            | Backend             | DevOps / Deployment           | Cloud            | Tools                                       |
-| ---------------------------------- | ------------------- | ----------------------------- | ---------------- | ------------------------------------------- |
-| RAG, LLMs, Multimodal, Fine-tuning, Multi-agents | FastAPI, PostgreSQL | Docker, CI/CD, GitHub Actions | AWS EC2, S3, RDS | LangChain, LangGraph, CrewAI, FAISS, Chroma |
-
-📫 Contact
-
-LinkedIn: www.linkedin.com/in/fatima-zaidan
-
-GitHub: www.github.com/fatima-zaidan
-
-Email: fatima.zaidan26@gmail.com
+I'm interested in Generative AI, AI engineering, agentic systems, solution design, and building AI systems that solve meaningful business problems.
